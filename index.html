@@ -19,7 +19,7 @@
 <body>
   <div class="container">
     <div class="heading">
-      <h1 class="title">2048</h1>
+      <h1 class="title">🦞 2048</h1>
       <div class="scores-container">
         <div class="score-container">0</div>
         <div class="best-container">0</div>
@@ -27,16 +27,16 @@
     </div>
 
     <div class="above-game">
-      <p class="game-intro">Join the numbers and get to the <strong>2048 tile!</strong></p>
-      <a class="restart-button">New Game</a>
+      <p class="game-intro">合并数字，冲击 <strong>2048!</strong></p>
+      <a class="restart-button">新开一局</a>
     </div>
 
     <div class="game-container">
       <div class="game-message">
         <p></p>
         <div class="lower">
-	        <a class="keep-playing-button">Keep going</a>
-          <a class="retry-button">Try again</a>
+	        <a class="keep-playing-button">继续冲分</a>
+          <a class="retry-button">再来一局</a>
         </div>
       </div>
 
@@ -72,12 +72,17 @@
       </div>
     </div>
 
+    <div class="ad-actions">
+      <a class="ad-button ad-revive-button">看广告复活</a>
+      <a class="ad-button ad-double-button">看广告双倍虾币</a>
+    </div>
+
     <p class="game-explanation">
-      <strong class="important">How to play:</strong> Use your <strong>arrow keys</strong> to move the tiles. When two tiles with the same number touch, they <strong>merge into one!</strong>
+      <strong class="important">玩法：</strong>使用 <strong>方向键</strong> 移动方块；相同数字碰撞会 <strong>合并升级</strong>。
     </p>
     <hr>
     <p>
-    <strong class="important">Note:</strong> This site is the official version of 2048. You can play it on your phone via <a href="http://git.io/2048">http://git.io/2048.</a> All other apps or sites are derivatives or fakes, and should be used with caution.
+    <strong class="important">提示：</strong>当前为开源改造版，后续将接入微信小游戏激励广告与龙虾主题换皮。
     </p>
     <hr>
     <p>
@@ -94,6 +99,7 @@
   <script src="js/tile.js"></script>
   <script src="js/local_storage_manager.js"></script>
   <script src="js/game_manager.js"></script>
+  <script src="js/lobster_upgrade.js"></script>
   <script src="js/application.js"></script>
 </body>
 </html>
